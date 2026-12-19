@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Design tokens. Calm, warm dark theme: ink background, paper-white text,
+   one brass accent used sparingly. Token names are shared by every game. */
+@theme {
+  --color-bg: #0f1317;
+  --color-panel: #161b21;
+  --color-panel-2: #1e252d;
+  --color-line: #2a323b;
+  --color-ink: #ebe5d9;
+  --color-mute: #8c949e;
+  --color-team-a: #e0875f;
+  --color-team-b: #5aa9b0;
+  --color-good: #6ea883;
+  --color-bad: #d2625a;
+  --color-accent: #d3a654;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+
+  --radius-xl: 0.75rem;
+  --radius-2xl: 0.875rem;
+  --radius-3xl: 1rem;
+
+  --animate-rise: rise 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-fade: fade 0.18s ease-out;
+  @keyframes rise {
+    from { transform: translateY(18px); opacity: 0; }
+    to { transform: none; opacity: 1; }
+  }
+  @keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+button { cursor: pointer; touch-action: manipulation; }
+button:disabled { cursor: not-allowed; opacity: .4; }
+.font-display { font-family: var(--font-display); letter-spacing: -0.01em; }
+.label { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--color-mute); font-weight: 600; }

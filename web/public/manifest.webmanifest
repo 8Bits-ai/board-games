@@ -1,0 +1,10 @@
+{
+  "name": "Oyun Gecesi",
+  "short_name": "Oyun Gecesi",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1317",
+  "theme_color": "#0f1317",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

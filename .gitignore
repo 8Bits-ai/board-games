@@ -1,0 +1,11 @@
+node_modules/
+web/dist/
+*.local
+.env.local
+.DS_Store
+/server/api
+*.tsbuildinfo
+web/public/promo/raw/
+
+# third-party rulebook (licensed; reference only, not ours to publish)
+secret_hitler_*.pdf

@@ -1,0 +1,7 @@
+**/node_modules
+web/dist
+**/.env.local
+.git
+docs
+web/public/promo/raw/
+web/public/promo/REPORT.md

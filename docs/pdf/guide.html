@@ -1,0 +1,143 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Nasıl oynanır · 8bits</title><style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#0f1317;color:#ebe5d9;font:15px/1.55 -apple-system,system-ui,sans-serif}
+.page{width:210mm;height:297mm;padding:16mm 16mm 12mm;page-break-after:always;position:relative;overflow:hidden;background:#0f1317}
+.page:last-child{page-break-after:auto}
+h1,h2,h3,.d{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-weight:400;margin:0}
+.k{letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:#8c949e}
+.mute{color:#8c949e}
+img{display:block;width:100%;border-radius:10px;border:1px solid #2a323b;object-fit:cover}
+.step{margin-bottom:7mm}
+.step h3{font-size:24px;display:flex;gap:12px;align-items:baseline;margin-bottom:3mm}
+.step h3 span{color:#d3a654}
+.step p{margin:3mm 0 0;color:rgba(235,229,217,.88)}
+.row{display:flex;gap:4mm}.row figure{flex:1;margin:0}.row figcaption{text-align:center;font-size:12px;color:#8c949e;margin-top:1.5mm}
+.wide{aspect-ratio:16/7}
+.pw{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:4mm}
+.pw div{border:1px solid #2a323b;border-radius:10px;padding:3mm 4mm}
+.pw b{display:block;color:#d3a654;font-weight:600}
+.pw span{font-size:13px;color:#8c949e}
+.foot{position:absolute;bottom:8mm;left:16mm;right:16mm;display:flex;justify-content:space-between;font-size:11px;color:#8c949e;border-top:1px solid #2a323b;padding-top:3mm}
+.cover{padding:0}
+.cover .hero{height:150mm;position:relative}
+.cover .hero img{height:100%;border:0;border-radius:0}
+.cover .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0f1317 3%,transparent 55%)}
+.cover .body{padding:0 16mm;margin-top:-28mm;position:relative;z-index:2}
+.cover h1{font-size:64px;line-height:1}
+.url{display:flex;align-items:center;gap:7mm;margin-top:8mm;border:1px solid #d3a654;border-radius:14px;padding:5mm 6mm}
+.url img{width:30mm;height:30mm;flex:none;border:0;border-radius:0;object-fit:contain}
+.url .d{font-size:30px;color:#d3a654}
+ol.start{padding-left:5mm;margin:6mm 0 0}ol.start li{margin-bottom:2mm}
+.box{border:1px solid #2a323b;border-radius:10px;padding:4mm 5mm;margin-top:5mm}
+.tb{width:100%;border-collapse:collapse;border:1px solid #2a323b;border-radius:10px;overflow:hidden;margin-top:3mm;font-size:14px}
+.tb th{font-weight:400;color:#8c949e;text-align:left;padding:2.5mm 4mm}
+.tb td{padding:2.5mm 4mm;border-top:1px solid #2a323b}
+.tb td:first-child{font-weight:600}
+.tb .yes{color:#d3a654}
+</style></head><body>
+
+<section class="page cover">
+  <div class="hero"><img src="../../web/public/promo/kb-hero-960.webp"></div>
+  <div class="body">
+    <div class="k">Gizli rollü korsan oyunu · 5–10 oyuncu · 30–45 dk</div>
+    <h1 style="margin-top:3mm">Kara Bayrak</h1>
+    <p class="mute" style="font-size:17px;margin:4mm 0 0;max-width:150mm">Gemide hain var. Miçolar gemiyi Hazine Adası'na ulaştırmaya, gizli Korsanlar ise gemiyi ele geçirmeye çalışıyor. Telefon sadece kartları ve oyları tutar; oyun masada, sizin aranızda geçer.</p>
+    <div class="url">
+      <img src="qr.svg">
+      <div><div class="k">Oynamak için</div><div class="d">www.8bits.com.tr</div>
+      <ol class="start">
+        <li>Siteye gir, e-postanla kayıt ol.</li>
+        <li>Bir kişi <b>Kara Bayrak</b> odası kurar ve kodu gruba atar.</li>
+        <li>Diğerleri kodu girip odaya katılır. Hepsi bu.</li>
+      </ol></div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="k">Nasıl oynanır</div>
+  <h2 style="font-size:34px;margin:2mm 0 8mm">Adım adım</h2>
+  <div class="step"><h3><span>1</span>Gizli roller</h3>
+    <div class="row" style="padding:0 14mm">
+      <figure><img src="../../web/public/promo/kb-mico-450.webp"><figcaption>Miço</figcaption></figure>
+      <figure><img src="../../web/public/promo/kb-korsan-450.webp"><figcaption>Korsan</figcaption></figure>
+      <figure><img src="../../web/public/promo/kb-karasakal-450.webp"><figcaption>Karasakal</figcaption></figure>
+    </div>
+    <p>Herkes telefonundan gizli bir rol alır: Miço, Korsan ya da Karasakal. Korsanlar birbirini ve Karasakal'ı tanır. 5–6 kişilik oyunda Karasakal da korsanlarını tanır; 7 ve üstünde kimseyi tanımaz. Miçolar kimin kim olduğunu bilmez, tartışarak bulmaya çalışır.</p>
+  </div>
+  <div class="step"><h3><span>2</span>Kaptan dümencisini seçer</h3>
+    <img class="wide" src="../../web/public/promo/kb-table-800.webp">
+    <p>Kaptanlık masadaki oturma sırasıyla döner; sırayı oda sahibi lobide ayarlar. Kaptan bir dümenci aday gösterir. Masa tartışır, itiraz eder; kaptan fikrini değiştirebilir. Moderatör oylamayı başlatınca aday kilitlenir. Bir önceki kaptan ve dümenci bu tur dümenci olamaz.</p>
+  </div>
+  <div class="foot"><span>Kara Bayrak</span><span>www.8bits.com.tr</span></div>
+</section>
+
+<section class="page">
+  <div class="step"><h3><span>3</span>Yo-ho! ya da Hayır!</h3>
+    <p style="margin-top:0">Herkes oy verir: telefondan gizlice ya da masada yüz yüze. Çoğunluk “Yo-ho!” derse kaptan ve dümenci göreve başlar. Reddedilirse fırtına bir artar ve kaptanlık sıradakine geçer.</p>
+  </div>
+  <div class="step"><h3><span>4</span>Rotayı çizmek</h3>
+    <div class="row" style="padding:0 34mm">
+      <figure><img src="../../web/public/promo/kb-liman-400.webp"><figcaption>Liman</figcaption></figure>
+      <figure><img src="../../web/public/promo/kb-acikdeniz-400.webp"><figcaption>Açık Deniz</figcaption></figure>
+    </div>
+    <p>Kaptan destenin üstünden 3 rota kartı çeker ve birini gizlice eler. Kalan 2 kart dümenciye gider; dümenci birini oynar. Elenen kartı kimse görmez: kaptan da dümenci de masaya istediğini söyleyebilir. Liman gemiyi Hazine Adası'na yaklaştırır, Açık Deniz korsanların işine yarar. Kim yalan söylüyor?</p>
+  </div>
+  <div class="step"><h3><span>5</span>Fırtına ve Uçan Hollandalı</h3>
+    <img class="wide" style="aspect-ratio:16/6" src="../../web/public/promo/kb-dutchman-800.webp">
+    <p>Üst üste 3 oylama reddedilirse ufukta Uçan Hollandalı görünür: destenin üstteki kartı kendiliğinden oynanır ve güç vermez. Uzun süre anlaşamayan mürettebat gemiyi kadere bırakır.</p>
+  </div>
+  <div class="foot"><span>Kara Bayrak</span><span>www.8bits.com.tr</span></div>
+</section>
+
+<section class="page">
+  <div class="step"><h3><span>6</span>Kaptanın güçleri</h3>
+    <img class="wide" style="aspect-ratio:16/6" src="../../web/public/promo/kb-plank-800.webp">
+    <p>Bazı Açık Deniz kartları oynandığında kaptan bir güç kullanır. Hangi kartta hangi güç geldiği oyuncu sayısına göre değişir ve izde simgesiyle görünür.</p>
+    <div class="pw">
+      <div><b>Dürbün</b><span>Destenin üstündeki 3 karta gizlice bakar; bu kartlar sıradaki kaptana gidecek.</span></div>
+      <div><b>Sandık araması</b><span>Bir oyuncunun Miço mu Korsan mı olduğunu öğrenir. Masaya doğruyu da söyleyebilir, yalanı da.</span></div>
+      <div><b>Pranga</b><span>Seçilen oyuncu sonraki turda oy veremez ve dümenci olamaz.</span></div>
+      <div><b>Tahtaya yürüt</b><span>Bir oyuncu oyundan çıkar. Karasakal ise Miçolar hemen kazanır.</span></div>
+    </div>
+  </div>
+  <div class="step"><h3><span>7</span>Kim kazanır?</h3>
+    <div class="pw" style="margin-top:0">
+      <div><b style="color:#5aa9b0">Miçolar</b><span>5 Liman'la Hazine Adası'na ulaşırsa ya da Karasakal'ı tahtaya yürütürse.</span></div>
+      <div><b style="color:#e0875f">Korsanlar</b><span>6 Açık Deniz'le ya da 3 Açık Deniz'den sonra Karasakal dümenci seçilirse: gemi lanetlenir, korsan gemisine dönüşür.</span></div>
+    </div>
+  </div>
+  <div class="box"><div class="k" style="margin-bottom:2mm">Moderatör</div>
+    <span class="mute">Odayı kuran kişi moderatördür; ister oynar, ister sadece yönetir. Oylamanın telefondan mı masada mı yapılacağını, korsanların birbirini ekranda mı yoksa gözler kapalı mı tanıyacağını oda ayarlarından seçer. Oyun sırasında telefonu ona sırayla ne yapacağını söyler: kaptanı duyur, oylamayı başlat, sonucu açıkla.</span>
+  </div>
+  <div class="foot"><span>Kara Bayrak</span><span>www.8bits.com.tr</span></div>
+</section>
+
+<section class="page">
+  <div class="step"><h3><span>8</span>Oyuncu sayısına göre</h3>
+    <p style="margin-top:0">Oyun 5–10 oyuncuyla oynanır; sadece yöneten moderatör bu sayıya dahil değildir. Her oyunda bir Karasakal vardır. Kalabalık masada korsan sayısı artar ama Karasakal adamlarını tanımaz.</p>
+    <div class="k" style="margin-top:7mm">Roller</div>
+    <table class="tb"><tr><th>Oyuncu</th><th>Miço</th><th>Korsan</th><th>Karasakal korsanları tanır mı?</th></tr><tr><td>5</td><td>3</td><td>1</td><td class=yes>Evet</td></tr><tr><td>6</td><td>4</td><td>1</td><td class=yes>Evet</td></tr><tr><td>7</td><td>4</td><td>2</td><td>Hayır</td></tr><tr><td>8</td><td>5</td><td>2</td><td>Hayır</td></tr><tr><td>9</td><td>5</td><td>3</td><td>Hayır</td></tr><tr><td>10</td><td>6</td><td>3</td><td>Hayır</td></tr></table>
+    <div class="k" style="margin-top:9mm">Açık Deniz kartlarıyla gelen güçler</div>
+    <p style="margin-top:2mm" class="mute">Kaçıncı Açık Deniz kartı oynandığında kaptanın hangi gücü kullandığı. 6. Açık Deniz'de korsanlar kazanır.</p>
+    <table class="tb"><tr><th>Oyuncu</th><th>1.</th><th>2.</th><th>3.</th><th>4.</th><th>5.</th></tr><tr><td>5–6</td><td>–</td><td>Dürbün</td><td>Pranga</td><td>Tahtaya yürüt</td><td>Tahtaya yürüt</td></tr><tr><td>7–8</td><td>–</td><td>Sandık araması</td><td>Pranga</td><td>Tahtaya yürüt</td><td>Tahtaya yürüt</td></tr><tr><td>9–10</td><td>Sandık araması</td><td>Dürbün</td><td>Pranga</td><td>Tahtaya yürüt</td><td>Tahtaya yürüt</td></tr></table>
+    <div class="box" style="margin-top:9mm"><div class="k" style="margin-bottom:2mm">Desteden</div>
+      <span class="mute">Destede 7 Liman ve 10 Açık Deniz kartı var. Destede 3 karttan az kalınca elenen kartlar desteye katılıp karıştırılır.</span></div>
+  </div>
+  <div class="foot"><span>Kara Bayrak</span><span>www.8bits.com.tr</span></div>
+</section>
+
+<section class="page cover">
+  <div class="hero" style="height:120mm"><img src="../../web/public/promo/yk-hero-960.webp"></div>
+  <div class="body">
+    <div class="k">Takımla kelime anlatma · 4+ oyuncu</div>
+    <h1 style="font-size:52px;margin-top:3mm">Yasaklı Kelime</h1>
+    <div class="step" style="margin-top:7mm"><h3><span>1</span>İki takım, bir anlatıcı</h3><p style="margin-top:0">Anlatıcı kartı görür ve kelimeyi, kartta yazan yasaklı kelimeleri kullanmadan takımına anlatır.</p></div>
+    <div class="step"><h3><span>2</span>Takım tahmin eder</h3><p style="margin-top:0">Takım arkadaşları kartı görmez, yüksek sesle tahmin eder. Bilinince anlatıcı “Doğru”ya basar: +1. Pas hakkı sınırlıdır.</p></div>
+    <div class="step"><h3><span>3</span>Rakip izler</h3><p style="margin-top:0">Rakip takım da kartı görür. Yasaklı kelime söylenirse “Faul”e basar: −1.</p></div>
+    <div class="step"><h3><span>4</span>Kaç telefon?</h3><p style="margin-top:0">Herkes kendi telefonuyla, takım başına bir telefonla ya da tek telefon elden ele. Her raundda iki takım birer kez anlatır; en çok puan alan kazanır.</p></div>
+  </div>
+  <div class="foot"><span>Yasaklı Kelime</span><span>www.8bits.com.tr</span></div>
+</section>
+</body></html>

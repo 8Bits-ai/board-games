@@ -1,0 +1,14 @@
+# Files not uploaded by `gcloud run deploy --source .`
+.gcloudignore
+.git
+**/node_modules/
+web/dist/
+**/.env.local
+*.local
+.DS_Store
+/server/api
+*.tsbuildinfo
+docs/
+scripts/
+web/public/promo/raw/
+web/public/promo/REPORT.md
